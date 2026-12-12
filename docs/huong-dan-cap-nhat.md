@@ -22,6 +22,7 @@ Gần như mọi chữ tiếng Anh nằm trong `src/content/site.ts`, chữ ti�
 | Cách làm việc với khách hàng             | `workflow`                                           |
 | GA4, Tag Manager, Google Ads             | `growth`                                             |
 | WordPress và WooCommerce                 | `websites`                                           |
+| Case study (Selected work), link PDF     | `work` (ảnh bìa trong `public/work/`)                |
 | Hai công cụ (UTM, ước tính ngân sách)    | `tools`                                              |
 | Kết quả, lời giới thiệu, sản phẩm mẫu    | `proof` (xem mục 3)                                  |
 | Kỹ năng, chứng chỉ, học vấn, ngoại ngữ   | `credentials`                                        |
@@ -32,7 +33,7 @@ Quy tắc nội dung (giữ nguyên, không ngoại lệ):
 
 - Chỉ tên **Devan**, không đưa tên thật lên site. Liên hệ qua LinkedIn và email `tmt.economics@gmail.com` (sửa ở `site.email` trong `src/content/site.ts`); email hiện ở phần Contact, footer và CV.
 - Tiếng Anh, viết hoa đầu câu, câu ngắn, không phóng đại.
-- Không tên hay logo khách hàng, không case study.
+- Không logo khách hàng. Tên khách hàng và case study chỉ có ở phần **Selected work** (bạn cung cấp, 12/2026): giữ nguyên số liệu như bạn đưa, giữ dòng ghi chú nhãn hiệu, không dùng logo, màu hay ảnh quảng cáo của GMAC.
 - Không bịa số liệu. Số liệu minh họa trong các bảng mô phỏng luôn ghi "Sample".
 - Chưa chắc thì để `TODO:` trong code, không đưa lên trang.
 

@@ -5,6 +5,7 @@ import Summary from "@/components/Summary";
 import SectionDots from "@/components/SectionDots";
 import SectionMenu from "@/components/SectionMenu";
 import Tools from "@/components/Tools";
+import Work from "@/components/Work";
 import Proof, { hasProof } from "@/components/Proof";
 import ScrollScenes from "@/components/ScrollScenes";
 import HeroBackdrop from "@/components/HeroBackdrop";
@@ -404,7 +405,8 @@ export default function Portfolio({
           return <Section key={id} c={c} rev={i % 2 === 1} />;
         })}
 
-        {/* Interactive tools, then proof (hidden until the owner adds entries) */}
+        {/* Selected work: case studies, then interactive tools, then proof (hidden until the owner adds entries) */}
+        <Work c={c} />
         <Tools c={c} />
         <Proof c={c} />
 

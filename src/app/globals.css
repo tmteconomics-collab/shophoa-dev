@@ -1220,6 +1220,137 @@ html[data-gl="on"] .fallback-photo {
   margin: 0;
 }
 
+/* ---------- Selected work: case-study cards ---------- */
+.work {
+  position: relative;
+  padding: 14vh 0;
+}
+.work-grid {
+  list-style: none;
+  margin: 2rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+}
+@media (min-width: 900px) {
+  .work-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+  }
+}
+.work-card {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
+  background: var(--glass-strong);
+  transition: border-color 0.2s ease;
+}
+/* The one hover/focus cue: the card edge warms to sun. No movement. */
+.work-card:hover,
+.work-card:focus-within {
+  border-color: rgb(255 210 63 / 0.6);
+}
+.work-thumb img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-bottom: 1px solid var(--line);
+}
+.work-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  padding: clamp(1.25rem, 3vw, 1.75rem);
+}
+.work-meta {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.75rem;
+  font-size: 0.9rem;
+  color: var(--color-muted);
+}
+.work-role {
+  padding: 0.1rem 0.65rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-ink);
+}
+.work-title {
+  margin: 0;
+}
+.work-line {
+  margin: 0;
+  font-size: 1.05rem;
+}
+.work-metrics {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+.work-metrics li {
+  display: grid;
+  align-content: start;
+  gap: 0.25rem;
+  padding-top: 0.7rem;
+  border-top: 1px solid var(--line);
+}
+.work-metrics b {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-stretch: 90%;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  line-height: 1;
+  color: var(--color-sun);
+}
+.work-metrics span {
+  font-size: 0.85rem;
+  line-height: 1.35;
+  color: var(--color-muted);
+}
+.work-links {
+  margin-top: auto;
+  padding-top: 0.35rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.1rem;
+}
+/* Quieter text links to the other languages; 44px tall so they are easy to tap. */
+.work-alt {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: rgb(255 210 63 / 0.55);
+  text-underline-offset: 0.25em;
+}
+.work-alt:hover {
+  text-decoration-color: var(--color-sun);
+}
+.work-note {
+  margin: 1.5rem 0 0;
+  max-width: 72ch;
+  font-size: 0.85rem;
+  color: var(--color-muted);
+}
+@media (prefers-reduced-motion: reduce) {
+  .work-card {
+    transition: none;
+  }
+}
+
 /* ---------- Skills, certifications, education ---------- */
 .creds {
   position: relative;
@@ -3055,6 +3186,7 @@ html[data-scrolled="on"] .site-header {
   }
   .ai,
   .creds,
+  .work,
   .tools,
   .proof {
     padding: 9vh 0;

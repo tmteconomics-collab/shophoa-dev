@@ -4,7 +4,7 @@
 // against that shape, so a missing or renamed field fails the build.
 // Decorative dashboard mocks (GA4, Google Ads, WooCommerce) keep their English
 // product labels, since they mirror the real tools' interfaces.
-import { site } from "./site";
+import { site, work, type PdfLang } from "./site";
 
 export const viSite = {
   ...site,
@@ -213,6 +213,48 @@ export const viProof = {
   results: [] as { value: string; label: string; context: string }[],
   testimonials: [] as { quote: string; name: string; role: string }[],
   samples: [] as { title: string; kind: string; text: string; url: string }[],
+};
+
+// Same case studies, figures and links as `work` in site.ts. Campaign names stay
+// in English (they are event names); the main button opens the Vietnamese PDF.
+const [gmacIndia, mbaTourHcm] = work.studies;
+export const viWork = {
+  title: "Chiến dịch tiêu biểu",
+  intro: "Case study các chiến dịch truyền thông, viết từ vị trí Account Manager",
+  read: "Đọc case study (PDF)",
+  primary: "vi" as PdfLang,
+  langs: {
+    en: { short: "English", full: "tiếng Anh" },
+    vi: { short: "Tiếng Việt", full: "tiếng Việt" },
+    both: { short: "EN · VI", full: "song ngữ Anh – Việt" },
+  },
+  pdfName: "bản PDF case study",
+  newTab: "mở trên Google Drive trong tab mới",
+  studies: [
+    {
+      ...gmacIndia,
+      period: "27/8 – 22/9/2026 · Cốc Cốc Ads",
+      line: "Chiến dịch tăng traffic trong một tháng, vượt mục tiêu lượt nhấp 47%.",
+      metrics: [
+        { value: "12.980", label: "lượt nhấp (147,5% kế hoạch)" },
+        { value: "26%", label: "CPC thấp hơn kế hoạch" },
+        { value: "4", label: "định dạng quảng cáo" },
+      ],
+      cover: { ...gmacIndia.cover, alt: "Ảnh bìa case study GMAC Tours India và châu Á – Thái Bình Dương" },
+    },
+    {
+      ...mbaTourHcm,
+      period: "25/6 – 26/7/2026 · Cốc Cốc Ads",
+      line: "Năm định dạng quảng cáo mang về lượt nhấp nhiều hơn kế hoạch 15%, với chi phí mỗi nhấp thấp hơn 41%.",
+      metrics: [
+        { value: "26.004", label: "lượt nhấp (115% kế hoạch)" },
+        { value: "41%", label: "CPC thấp hơn kế hoạch" },
+        { value: "5", label: "định dạng quảng cáo" },
+      ],
+      cover: { ...mbaTourHcm.cover, alt: "Ảnh bìa case study The MBA Tour Thành phố Hồ Chí Minh" },
+    },
+  ],
+  note: "Case study trong portfolio. Số liệu đã được làm tròn; quy đổi USD theo tỷ giá 1 USD = 26.000 VNĐ. GMAC và GMAT là nhãn hiệu của Graduate Management Admission Council, tổ chức này không liên kết và không bảo trợ cho các nội dung này.",
 };
 
 export const viAi = {

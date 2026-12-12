@@ -254,6 +254,71 @@ export const proof = {
   samples: [] as { title: string; kind: string; text: string; url: string }[],
 };
 
+// Selected work: two media case studies the owner wrote and supplied
+// (2026-12-12), with every title, figure and link from the owner's brief.
+// The PDFs live on Google Drive. No GMAC logo, colours or campaign ad images;
+// the trademark note below stays with the section.
+export type PdfLang = "en" | "vi" | "both";
+export const work = {
+  title: "Selected work",
+  intro: "Media campaign case studies, written from the Account Manager seat",
+  read: "Read case study (PDF)",
+  // Which PDF the main button opens on this language's page; the others become text links.
+  primary: "en" as PdfLang,
+  langs: {
+    en: { short: "English", full: "English" },
+    vi: { short: "Tiếng Việt", full: "Vietnamese" },
+    both: { short: "EN · VI", full: "English and Vietnamese" },
+  },
+  pdfName: "case study PDF",
+  newTab: "opens on Google Drive in a new tab",
+  studies: [
+    {
+      id: "gmac-india-apac",
+      title: "GMAC Tours: India & Asia-Pacific Virtual MBA Event",
+      period: "27 Aug – 22 Sep 2026 · Cốc Cốc Ads",
+      line: "A one-month traffic campaign that beat its click target by 47%.",
+      role: "Account Manager",
+      metrics: [
+        { value: "12,980", label: "clicks (147.5% of plan)" },
+        { value: "26%", label: "CPC below plan" },
+        { value: "4", label: "ad formats" },
+      ],
+      cover: {
+        src: "/work/portfolio-gmac-india-apac-cover",
+        alt: "Cover of the GMAC Tours India and Asia-Pacific case study",
+      },
+      pdf: {
+        en: "https://drive.google.com/file/d/10eyjXjsQqEDDFQmEaDNM9B-R3FlhX2Ti/view",
+        vi: "https://drive.google.com/file/d/1lI7i-K3AV2-gZ5X18hBiFjGEUtfgl71M/view",
+        both: "https://drive.google.com/file/d/15OWO79s0QT2ucQ8qZuCExVEUqcfk7JcD/view",
+      },
+    },
+    {
+      id: "mba-tour-hcm",
+      title: "The MBA Tour: Ho Chi Minh City",
+      period: "25 Jun – 26 Jul 2026 · Cốc Cốc Ads",
+      line: "Five ad formats delivered 15% more clicks than planned at 41% lower cost per click.",
+      role: "Account Manager",
+      metrics: [
+        { value: "26,004", label: "clicks (115% of plan)" },
+        { value: "41%", label: "CPC below plan" },
+        { value: "5", label: "ad formats" },
+      ],
+      cover: {
+        src: "/work/portfolio-gmac-mba-tour-hcm-cover",
+        alt: "Cover of The MBA Tour Ho Chi Minh City case study",
+      },
+      pdf: {
+        en: "https://drive.google.com/file/d/16Y6EIbpDlRlBpAjgbC40xYEYpDxrVtSZ/view",
+        vi: "https://drive.google.com/file/d/1hfiNYnYsGYU0BHv4WB2MJlHihOSEgc4Z/view",
+        both: "https://drive.google.com/file/d/1nzOLNLHUgegPkXhTTzztdpi2NzrHVRKt/view",
+      },
+    },
+  ],
+  note: "Portfolio case studies. Figures are rounded; USD converted at 1 USD = 26,000 VND. GMAC and GMAT are trademarks of the Graduate Management Admission Council, which is not affiliated with and does not endorse this work.",
+};
+
 export const ai = {
   title: "Built with AI",
   intro:

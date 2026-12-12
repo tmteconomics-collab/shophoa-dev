@@ -13,6 +13,7 @@ export function sectionList(
     "summary",
     "about",
     ...order,
+    "work",
     "tools",
     ...(proof ? ["proof"] : []),
     "built-with-ai",

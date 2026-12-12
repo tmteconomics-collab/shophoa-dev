@@ -17,6 +17,7 @@ import {
   summary,
   tools,
   websites,
+  work,
   workflow,
 } from "./site";
 import {
@@ -33,6 +34,7 @@ import {
   viSummary,
   viTools,
   viWebsites,
+  viWork,
   viWorkflow,
 } from "./vi";
 
@@ -136,6 +138,7 @@ const uiEn: Ui = {
     process: "How I work",
     measurement: "Measurement",
     websites: "WordPress",
+    work: "Selected work",
     tools: "Tools",
     proof: "Results and references",
     "built-with-ai": "Built with AI",
@@ -235,6 +238,7 @@ const uiVi: Ui = {
     process: "Cách làm việc",
     measurement: "Đo lường",
     websites: "WordPress",
+    work: "Chiến dịch tiêu biểu",
     tools: "Công cụ",
     proof: "Kết quả và tham chiếu",
     "built-with-ai": "Dựng bằng AI",
@@ -323,6 +327,7 @@ export interface Content {
   workflow: typeof workflow;
   growth: typeof growth;
   websites: typeof websites;
+  work: typeof work;
   tools: typeof tools;
   proof: typeof proof;
   ai: typeof ai;
@@ -348,6 +353,7 @@ const en: Content = {
   workflow,
   growth,
   websites,
+  work,
   tools,
   proof,
   ai,
@@ -372,6 +378,7 @@ const vi: Content = {
   workflow: viWorkflow,
   growth: viGrowth,
   websites: viWebsites,
+  work: viWork,
   tools: viTools,
   proof: viProof,
   ai: viAi,
