@@ -8,28 +8,28 @@ import { site, work, type PdfLang } from "./site";
 
 export const viSite = {
   ...site,
-  role: "Chuyên viên Khách hàng Chiến lược",
-  company: "Nền tảng quảng cáo Cốc Cốc",
+  role: "Chuyên viên Performance Marketing",
+  status: "Đang mở cơ hội full-time · nhận dự án ngắn hạn",
   location: "Hà Nội, Việt Nam",
-  title: "Devan · Quảng cáo số tại Việt Nam",
+  title: "Devan · Performance marketing tại Việt Nam",
   description:
-    "Devan là Chuyên viên Khách hàng Chiến lược tại Nền tảng quảng cáo Cốc Cốc ở Hà Nội. Anh giúp thương hiệu tiếp cận người dùng Việt, đo lường hiệu quả bằng Google Analytics, Tag Manager và Google Ads, và dựng website WordPress cùng cửa hàng WooCommerce.",
+    "Devan là chuyên viên performance marketing tại Hà Nội, đang mở cơ hội full-time. Anh có hai năm vận hành chiến dịch cho thương hiệu và agency trên Nền tảng quảng cáo Cốc Cốc, đo lường bằng Google Tag Manager, GA4 và Google Ads, và dựng website WordPress cùng cửa hàng WooCommerce.",
 };
 
 export const viHero = {
-  lead: "Tôi giúp thương hiệu tiếp cận người dùng Việt trên Cốc Cốc,",
+  lead: "Tôi lên kế hoạch chiến dịch quảng cáo tiếp cận người dùng Việt,",
   highlight: "đo lường hiệu quả thật",
-  tail: "bằng công cụ của Google, và dựng website WordPress nơi quảng cáo dẫn về.",
+  tail: "bằng công cụ của Google, và dựng trang WordPress nơi quảng cáo dẫn về.",
   primaryCta: { label: "Kết nối trên LinkedIn", href: site.linkedin },
-  secondaryCta: { label: "Xem giải pháp quảng cáo", href: "#solutions" },
+  secondaryCta: { label: "Xem case study", href: "#work" },
   credit: "Bầu trời phỏng theo Vincent van Gogh, Đêm đầy sao (1889)",
 };
 
 export const viSummary = {
   title: "Tóm tắt nhanh",
-  role: "Chuyên viên Khách hàng Chiến lược tại Nền tảng quảng cáo Cốc Cốc, Hà Nội. Account Manager từ tháng 11/2024, giữ vai trò hiện tại từ tháng 6/2025.",
+  role: `${viSite.status}. Trước đó: Chuyên viên Khách hàng Chiến lược tại Nền tảng quảng cáo Cốc Cốc, Hà Nội (11/2024 – 11/2026).`,
   pillars: [
-    { text: "Bán và vận hành chiến dịch quảng cáo trên Cốc Cốc", href: "#solutions" },
+    { text: "Đã vận hành chiến dịch cho thương hiệu và agency trên Cốc Cốc", href: "#solutions" },
     { text: "Thiết lập đo lường với GA4, Tag Manager và Google Ads", href: "#measurement" },
     { text: "Dựng website WordPress và cửa hàng WooCommerce", href: "#websites" },
   ],
@@ -42,19 +42,20 @@ export const viAbout = {
   query: "devan là ai",
   bannerTitle: "Chào, tôi là Devan.",
   lines: [
-    "Tôi là Chuyên viên Khách hàng Chiến lược tại Nền tảng quảng cáo Cốc Cốc ở Hà Nội.",
-    "Tôi đồng hành cùng thương hiệu và agency từ buổi gặp đầu tiên qua mọi chiến dịch sau đó.",
-    "Tôi gia nhập với vai trò Account Manager vào tháng 11/2024 và chuyển sang vai trò hiện tại vào tháng 6/2025.",
-    "Tôi đang học MBA tại Đại học Ngoại thương theo hình thức bán thời gian, song song công việc toàn thời gian.",
+    "Tôi là chuyên viên performance marketing ở Hà Nội, đang mở cơ hội full-time và nhận dự án ngắn hạn.",
+    "Trong hai năm, tôi đồng hành cùng thương hiệu và agency trên Nền tảng quảng cáo Cốc Cốc, từ buổi gặp đầu tiên qua mọi chiến dịch sau đó.",
+    "Tôi gia nhập với vai trò Account Manager vào tháng 11/2024, lên Chuyên viên Khách hàng Chiến lược vào tháng 6/2025 và rời đi vào tháng 11/2026.",
+    "Tôi đang học MBA tại Đại học Ngoại thương theo hình thức bán thời gian.",
     "Tôi cũng tự xây công cụ của mình bằng AI. Trang web này là một trong số đó.",
   ],
-  caption: "Banner lớn trên trang tab mới là một trong những vị trí tôi bán. Trên trang này, vị trí đó là của tôi.",
+  caption:
+    "Banner lớn trên trang tab mới từng là một trong những vị trí tôi bán. Trên trang này, vị trí đó là của tôi.",
 };
 
 export const viSolutions = {
-  title: "Các giải pháp quảng cáo tôi triển khai",
+  title: "Các giải pháp quảng cáo tôi đã triển khai",
   intro:
-    "Nền tảng quảng cáo Cốc Cốc tiếp cận hàng chục triệu người dùng Việt trên máy tính và di động qua trình duyệt Cốc Cốc. Tôi ghép mục tiêu của từng thương hiệu với vị trí hiển thị và hình thức mua phù hợp.",
+    "Nền tảng quảng cáo Cốc Cốc tiếp cận hàng chục triệu người dùng Việt trên máy tính và di động qua trình duyệt Cốc Cốc. Trong hai năm, tôi ghép mục tiêu của từng thương hiệu với vị trí hiển thị và hình thức mua phù hợp.",
   stages: [
     {
       id: "awareness",
@@ -115,7 +116,8 @@ export const viSolutions = {
 
 export const viWorkflow = {
   title: "Cách tôi làm việc với khách hàng",
-  intro: "Không có case study ở đây. Đây là công việc thực tế, từng bước một.",
+  intro:
+    "Thói quen làm việc tôi mang đến mỗi tài khoản, từng bước một. Hai chiến dịch từ cách làm này nằm ở phần Chiến dịch tiêu biểu bên dưới.",
   steps: [
     {
       name: "Hiểu mục tiêu",
@@ -307,7 +309,7 @@ export const viCredentials = {
     degree: "Thạc sĩ Quản trị Kinh doanh",
     school: "Đại học Ngoại thương, Hà Nội",
     years: "2026–2028",
-    note: "Đang học, bán thời gian song song công việc toàn thời gian.",
+    note: "Đang học, bán thời gian.",
   },
   languages: [
     { name: "Tiếng Việt", level: "Bản ngữ" },
@@ -317,7 +319,7 @@ export const viCredentials = {
 
 export const viContact = {
   title: "Cùng trao đổi nhé.",
-  text: "Đang lên kế hoạch một chiến dịch cho người dùng Việt, hay tò mò cách tôi xây dựng bằng AI? Nhắn cho tôi qua LinkedIn hoặc email.",
+  text: "Bạn đang tuyển performance marketing, hay lên kế hoạch một chiến dịch cho người dùng Việt? Tôi đang mở cơ hội full-time và nhận dự án ngắn hạn. Nhắn cho tôi qua LinkedIn hoặc email.",
   cta: { label: "Nhắn tôi trên LinkedIn", href: site.linkedin },
   email: { label: `Email ${site.email}`, href: `mailto:${site.email}` },
   meta: "Hà Nội, Việt Nam · Tiếng Anh và Tiếng Việt",
@@ -326,13 +328,13 @@ export const viContact = {
 export const viCv = {
   title: "CV",
   profile:
-    "Chuyên viên Khách hàng Chiến lược tại Nền tảng quảng cáo Cốc Cốc ở Hà Nội. Tôi giúp thương hiệu và agency tiếp cận người dùng Việt với vị trí hiển thị và hình thức mua phù hợp, đo lường kết quả bằng Google Tag Manager, Google Analytics 4 và Google Ads, và dựng website WordPress cùng cửa hàng WooCommerce. Đang học MBA tại Đại học Ngoại thương song song công việc toàn thời gian.",
+    "Chuyên viên performance marketing tại Hà Nội, đang mở cơ hội full-time. Hai năm vận hành chiến dịch cho thương hiệu và agency trên Nền tảng quảng cáo Cốc Cốc: ghép mục tiêu với vị trí hiển thị và hình thức mua phù hợp, theo dõi kết quả và phát triển quan hệ lâu dài. Đo lường chiến dịch bằng Google Tag Manager, Google Analytics 4 và Google Ads; dựng website WordPress và cửa hàng WooCommerce. Đang học MBA tại Đại học Ngoại thương, bán thời gian.",
   experience: [
     {
       company: "Nền tảng quảng cáo Cốc Cốc",
       place: "Hà Nội",
       roles: [
-        { title: "Chuyên viên Khách hàng Chiến lược", dates: "6/2025 – nay" },
+        { title: "Chuyên viên Khách hàng Chiến lược", dates: "6/2025 – 11/2026" },
         { title: "Account Manager", dates: "11/2024 – 6/2025" },
       ],
       points: [

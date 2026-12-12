@@ -15,7 +15,8 @@ The full original brief is in `docs/original-brief.md`. This file records what w
 - Sections added on request (2026-10-03): **Measurement and performance marketing** (Google Tag Manager, GA4, Google Ads) and **Websites on WordPress**. Their panels are illustrations in the site's style: no product screenshots or logos, every figure labelled sample data and kept internally consistent (campaign rows add up to the report scorecards).
 
 ## Decisions delegated to Claude (2026-10-03)
-- Positioning line: the hero lead names all three pillars (Cốc Cốc ads, Google measurement, WordPress builds), since the owner added the last two on 2026-10-03.
+- Positioning line: the hero lead names all three pillars (ad campaigns, Google measurement, WordPress builds), since the owner added the last two on 2026-10-03.
+- Open to work (owner, 2026-12-12): the owner left Cốc Cốc Ad Platform in November 2026 and targets **performance marketing** roles. The site is positioned on skills, not an employer: `site.role` is "Performance marketer", `site.status` ("Open to full-time roles · taking short projects") shows in the short-version card and the CV page description, and Cốc Cốc is written as past experience (Account Manager from November 2024, Strategic Account Executive June 2025 to November 2026). No `worksFor` in the JSON-LD. When the owner's status changes, edit `site.status`/`viSite.status`, then re-render the CV PDFs and `public/og.jpg` (the hero line is in the preview image).
 - Platform reach: "tens of millions of users" (public figures range 22–30 million by year); no "decade" claim.
 - CPD on Cốc Cốc = cost per duration (fixed price for a placement over a set time).
 - Certifications listed by name only. MBA research focus not shown. No extra vibe-coding projects: the site is the project.

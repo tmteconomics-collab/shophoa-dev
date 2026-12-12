@@ -4,7 +4,8 @@
 import { chromium } from "playwright";
 
 const base = process.env.BASE_URL ?? "http://localhost:4173";
-const browser = await chromium.launch();
+// CHROME_PATH lets a CI or container point at a preinstalled Chromium.
+const browser = await chromium.launch({ executablePath: process.env.CHROME_PATH || undefined, args: ["--no-sandbox"] });
 const page = await browser.newPage({ viewport: { width: 1200, height: 630 } });
 await page.goto(`${base}/?static`, { waitUntil: "networkidle" });
 await page.addStyleTag({

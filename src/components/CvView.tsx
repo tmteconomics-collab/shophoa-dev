@@ -41,9 +41,7 @@ export default function CvView({ c, altCv }: { c: Content; altCv: string }) {
                 <span className="cv-brand">{site.name}</span>
               </h1>
               {c.cvNameSuffix ? <p className="cv-realname">{c.cvNameSuffix}</p> : null}
-              <p className="cv-role">
-                {site.role}, {site.company}
-              </p>
+              <p className="cv-role">{site.role}</p>
             </div>
             <ul className="cv-contact">
               <li>{site.location}</li>

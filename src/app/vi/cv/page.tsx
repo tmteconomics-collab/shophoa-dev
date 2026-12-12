@@ -6,7 +6,7 @@ import { ogImage } from "@/content/site";
 const c = getContent("vi");
 const { site, cv } = c;
 const title = `${site.name} · ${cv.title}`;
-const description = `CV của ${site.name}, ${site.role} tại ${site.company}, ${site.location}.`;
+const description = `CV của ${site.name}, ${site.role} tại ${site.location}. ${site.status}.`;
 
 export const metadata: Metadata = {
   title,

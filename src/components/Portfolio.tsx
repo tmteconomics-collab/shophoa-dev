@@ -326,7 +326,7 @@ export default function Portfolio({
           <div className="hero-scrim" aria-hidden="true" />
           <div className="wrap hero-inner">
             <p className="hero-meta">
-              {site.role}, {site.company}
+              {site.role}
               <span className="hero-meta-sep" aria-hidden="true" />
               {site.location}
             </p>

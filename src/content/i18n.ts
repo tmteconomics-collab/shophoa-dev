@@ -145,7 +145,7 @@ const uiEn: Ui = {
     skills: "Skills",
     contact: "Contact",
   },
-  summaryTerms: { now: "Now", whatIDo: "What I do", tools: "Tools", study: "Study", languages: "Languages" },
+  summaryTerms: { now: "Status", whatIDo: "What I do", tools: "Tools", study: "Study", languages: "Languages" },
   summaryCta: { linkedin: "Message me on LinkedIn", cv: "View CV" },
   creds: {
     skills: "Skills",
@@ -245,7 +245,7 @@ const uiVi: Ui = {
     skills: "Kỹ năng",
     contact: "Liên hệ",
   },
-  summaryTerms: { now: "Hiện tại", whatIDo: "Tôi làm gì", tools: "Công cụ", study: "Học vấn", languages: "Ngôn ngữ" },
+  summaryTerms: { now: "Trạng thái", whatIDo: "Tôi làm gì", tools: "Công cụ", study: "Học vấn", languages: "Ngôn ngữ" },
   summaryCta: { linkedin: "Nhắn tôi trên LinkedIn", cv: "Xem CV" },
   creds: {
     skills: "Kỹ năng",

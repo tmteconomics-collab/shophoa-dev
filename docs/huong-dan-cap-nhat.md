@@ -16,6 +16,7 @@ Gần như mọi chữ tiếng Anh nằm trong `src/content/site.ts`, chữ ti�
 | Muốn sửa                                 | Khối trong `site.ts`                                 |
 | ---------------------------------------- | ---------------------------------------------------- |
 | Câu mở đầu trên ảnh Starry Night         | `hero` (`lead`, `highlight` là phần tô vàng, `tail`) |
+| Chức danh, dòng trạng thái (open to work) | `site.role`, `site.status`                           |
 | Thẻ "The short version"                  | `summary`                                            |
 | Đoạn giới thiệu trong cửa sổ trình duyệt | `about`                                              |
 | Giải pháp quảng cáo Cốc Cốc              | `solutions`                                          |

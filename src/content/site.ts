@@ -14,8 +14,11 @@ export const site = {
   name: "Devan",
   // Owner's LinkedIn name. Used only in structured data, never shown on the page.
   legalName: "Tuan Tran",
-  role: "Strategic Account Executive",
-  company: "Cốc Cốc Ad Platform",
+  // Positioned on skills, not an employer: the owner left Cốc Cốc Ad Platform in
+  // November 2026 and is looking for performance marketing roles (owner, 2026-12-12).
+  role: "Performance marketer",
+  // Open-to-work line, shown in the short version card. Edit it here when that changes.
+  status: "Open to full-time roles · taking short projects",
   location: "Hanoi, Vietnam",
   // Absolute base for canonical, Open Graph and sitemap links. Set NEXT_PUBLIC_SITE_URL
   // for a custom domain; otherwise the build uses the address Vercel or Cloudflare
@@ -24,9 +27,9 @@ export const site = {
   linkedin: "https://www.linkedin.com/in/tuantran-ams",
   // Personal email, shown in Contact, the footer and the CV (owner request, 2026-10-15).
   email: "tmt.economics@gmail.com",
-  title: "Devan · Digital advertising in Vietnam",
+  title: "Devan · Performance marketing in Vietnam",
   description:
-    "Devan is a Strategic Account Executive at Cốc Cốc Ad Platform in Hanoi. He helps brands reach Vietnamese users, measures what works with Google Analytics, Tag Manager and Google Ads, and builds WordPress and WooCommerce sites.",
+    "Devan is a performance marketer in Hanoi, open to full-time roles. He spent two years on Cốc Cốc Ad Platform running brand and agency campaigns, measures results with Google Tag Manager, GA4 and Google Ads, and builds WordPress and WooCommerce sites.",
 };
 
 // Shared preview image for every page (Next.js replaces, not merges, openGraph per page).
@@ -38,21 +41,22 @@ export const ogImage = {
 };
 
 export const hero = {
-  // Three pillars, all confirmed by the owner: ad sales, measurement, web builds.
-  lead: "I help brands reach Vietnamese users on Cốc Cốc,",
+  // Three pillars, all confirmed by the owner: campaigns, measurement, web builds.
+  // No employer in the line; Cốc Cốc appears as experience further down.
+  lead: "I plan ad campaigns for Vietnamese users,",
   highlight: "measure what works",
-  tail: "with Google's tools, and build the WordPress sites their ads land on.",
+  tail: "with Google's tools, and build the WordPress pages they land on.",
   primaryCta: { label: "Connect on LinkedIn", href: site.linkedin },
-  secondaryCta: { label: "See ad solutions", href: "#solutions" },
+  secondaryCta: { label: "See case studies", href: "#work" },
   credit: "Sky after Vincent van Gogh, The Starry Night (1889)",
 };
 
 // "The short version": the whole portfolio in one card, for visitors who skim.
 export const summary = {
   title: "The short version",
-  role: "Strategic Account Executive at Cốc Cốc Ad Platform, Hanoi. Account Manager from November 2024, in this role since June 2025.",
+  role: `${site.status}. Previously Strategic Account Executive at Cốc Cốc Ad Platform, Hanoi (November 2024 to November 2026).`,
   pillars: [
-    { text: "Sell and run ad campaigns on Cốc Cốc", href: "#solutions" },
+    { text: "Ran brand and agency campaigns on Cốc Cốc's ad platform", href: "#solutions" },
     { text: "Set up measurement with GA4, Tag Manager and Google Ads", href: "#measurement" },
     { text: "Build WordPress sites and WooCommerce stores", href: "#websites" },
   ],
@@ -65,21 +69,21 @@ export const about = {
   query: "who is devan",
   bannerTitle: "Hi, I'm Devan.",
   lines: [
-    "I'm a Strategic Account Executive at Cốc Cốc Ad Platform in Hanoi.",
-    "I work with brands and agencies from the first meeting through every campaign that follows.",
-    "I joined as an Account Manager in November 2024 and moved into my current role in June 2025.",
-    "I'm studying for an MBA at Foreign Trade University, part-time, alongside full-time work.",
+    "I'm a performance marketer in Hanoi, open to full-time roles and short projects.",
+    "For two years I worked with brands and agencies on Cốc Cốc Ad Platform, from the first meeting through every campaign that followed.",
+    "I joined as an Account Manager in November 2024, became a Strategic Account Executive in June 2025, and moved on in November 2026.",
+    "I'm studying for an MBA at Foreign Trade University, part-time.",
     "I also build my own tools with AI. This site is one of them.",
   ],
-  caption: "The big banner on the new tab page is one of the placements I sell. On this page, the slot is mine.",
+  caption: "The big banner on the new tab page was one of the placements I sold. On this page, the slot is mine.",
 };
 
 export const solutions = {
-  title: "Ad solutions I work with",
+  title: "Ad formats I worked with",
   // Public figures for the browser range from 22 to 30 million users depending on the
   // year, so the copy says "tens of millions" rather than a number that may date.
   intro:
-    "Cốc Cốc's ad platform reaches tens of millions of Vietnamese users on PC and mobile through the Cốc Cốc browser. I match each brand's goal to the right placement and buying model.",
+    "Cốc Cốc's ad platform reaches tens of millions of Vietnamese users on PC and mobile through the Cốc Cốc browser. For two years I matched each brand's goal to the right placement and buying model.",
   stages: [
     {
       id: "awareness",
@@ -141,7 +145,7 @@ export const solutions = {
 
 export const workflow = {
   title: "How I work with clients",
-  intro: "No case studies here. This is the work itself, step by step.",
+  intro: "The habits I bring to every account, step by step. Two campaigns they produced are in Selected work below.",
   steps: [
     {
       name: "Understand the goal",
@@ -149,7 +153,7 @@ export const workflow = {
     },
     {
       name: "Plan and run the campaign",
-      text: "I manage several accounts and deadlines at once, coordinate our internal teams and outside partners, and handle requests and escalations quickly.",
+      text: "I manage several accounts and deadlines at once, coordinate internal teams and outside partners, and handle requests and escalations quickly.",
     },
     {
       name: "Forecast with data",
@@ -371,7 +375,7 @@ export const credentials = {
     degree: "Master of Business Administration",
     school: "Foreign Trade University, Hanoi",
     years: "2026 to 2028",
-    note: "In progress, part-time alongside full-time work.",
+    note: "In progress, part-time.",
   },
   languages: [
     { name: "Vietnamese", level: "Native" },
@@ -381,7 +385,7 @@ export const credentials = {
 
 export const contact = {
   title: "Let's talk.",
-  text: "Planning a campaign for Vietnamese users, or curious how I build with AI? Send me a message on LinkedIn or by email.",
+  text: "Hiring for performance marketing, or planning a campaign for Vietnamese users? I'm open to full-time roles and short projects. Send me a message on LinkedIn or by email.",
   cta: { label: "Message me on LinkedIn", href: site.linkedin },
   email: { label: `Email ${site.email}`, href: `mailto:${site.email}` },
   meta: "Hanoi, Vietnam · English and Vietnamese",
@@ -392,22 +396,22 @@ export const contact = {
 export const cv = {
   title: "CV",
   profile:
-    "Strategic Account Executive at Cốc Cốc Ad Platform in Hanoi. I help brands and agencies reach Vietnamese users with the right placement and buying model, measure results with Google Tag Manager, Google Analytics 4 and Google Ads, and build WordPress sites and WooCommerce stores. Studying for an MBA at Foreign Trade University alongside full-time work.",
+    "Performance marketer in Hanoi, open to full-time roles. Two years on Cốc Cốc Ad Platform running brand and agency campaigns: matching each goal to the right placement and buying model, tracking results and growing long-term relationships. I measure campaigns with Google Tag Manager, Google Analytics 4 and Google Ads, and build WordPress sites and WooCommerce stores. Studying for an MBA at Foreign Trade University, part-time.",
   experience: [
     {
       company: "Cốc Cốc Ad Platform",
       place: "Hanoi",
       roles: [
-        { title: "Strategic Account Executive", dates: "June 2025 to present" },
+        { title: "Strategic Account Executive", dates: "June 2025 to November 2026" },
         { title: "Account Manager", dates: "November 2024 to June 2025" },
       ],
       points: [
-        "Work with brands and agencies from the first meeting through campaign management.",
-        "Manage several accounts and deadlines at once, and handle client requests and escalations.",
-        "Coordinate internal teams and outside partners to deliver campaigns.",
-        "Negotiate and close contracts that work for both sides; grow long-term relationships and find new opportunities.",
-        "Track key metrics and forecast results, so campaigns are adjusted before they drift.",
-        "Sell new-tab banners, search keyword, native and shopping product ads, audience targeting and retargeting, on CPM, CPC and CPD models.",
+        "Worked with brands and agencies from the first meeting through campaign management.",
+        "Managed several accounts and deadlines at once, and handled client requests and escalations.",
+        "Coordinated internal teams and outside partners to deliver campaigns.",
+        "Negotiated and closed contracts that worked for both sides; grew long-term relationships and found new opportunities.",
+        "Tracked key metrics and forecast results, so campaigns were adjusted before they drifted.",
+        "Sold new-tab banners, search keyword, native and shopping product ads, audience targeting and retargeting, on CPM, CPC and CPD models.",
       ],
     },
   ],

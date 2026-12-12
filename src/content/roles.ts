@@ -29,11 +29,11 @@ export const roleVersions: RoleVersion[] = [
     slug: "account-management",
     label: "Account management and ad sales",
     description:
-      "Devan manages brand and agency accounts at Cốc Cốc Ad Platform in Hanoi, from the first meeting through every campaign, and measures results with Google's tools.",
+      "Devan managed brand and agency accounts on Cốc Cốc Ad Platform in Hanoi for two years, from the first meeting through every campaign, and measures results with Google's tools.",
     hero: {
-      lead: "I manage brand and agency accounts on Cốc Cốc Ad Platform,",
+      lead: "For two years I managed brand and agency accounts on Cốc Cốc Ad Platform,",
       highlight: "from the first meeting",
-      tail: "through every campaign that follows, with results measured on Google's tools.",
+      tail: "through every campaign that followed, with results measured on Google's tools.",
       secondaryCta: { label: "See how I work", href: "#process" },
     },
     order: ["process", "solutions", "measurement", "websites"],
@@ -42,7 +42,7 @@ export const roleVersions: RoleVersion[] = [
     slug: "performance-marketing",
     label: "Performance marketing and analytics",
     description:
-      "Devan sets up Google Tag Manager, GA4 and Google Ads so every campaign is measured the same way, and sells and runs campaigns on Cốc Cốc Ad Platform in Hanoi.",
+      "Devan sets up Google Tag Manager, GA4 and Google Ads so every campaign is measured the same way, after two years running brand and agency campaigns on Cốc Cốc Ad Platform in Hanoi.",
     hero: {
       lead: "I set up Tag Manager, GA4 and Google Ads so",
       highlight: "every campaign is measured the same way",
