@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build && node scripts/build-lean.mjs",
+    "build": "node scripts/build-lean.mjs bundle && next build && node scripts/build-lean.mjs",
     "build:next": "next build",
     "start": "npx serve out",
     "lint": "eslint . && tsc --noEmit",

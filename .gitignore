@@ -8,3 +8,5 @@ next-env.d.ts
 preview/
 .lighthouseci/
 screenshots/
+# Lean bundle, built before next build by scripts/build-lean.mjs
+public/_lean/

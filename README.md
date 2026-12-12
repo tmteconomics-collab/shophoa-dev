@@ -37,7 +37,7 @@ GitHub Actions (`.github/workflows/ci.yml`) runs the same on every pull request 
 
 ## Lean build
 
-`npm run build` runs `next build`, then `scripts/build-lean.mjs` swaps the React runtime in every exported page for one small bundle (`scripts/static-entry.ts`, about 7 KB; three.js stays a lazy chunk for WebGL devices only). The HTML is exactly what Next.js rendered, so content cannot drift. Lighthouse mobile, home page: Performance 95 to 99 lean against 79 to 89 with the React runtime; desktop 100.
+`npm run build` runs three steps: `node scripts/build-lean.mjs bundle` writes one small bundle (`scripts/static-entry.ts`, about 9 KB; three.js stays a lazy chunk for WebGL devices only) to `public/_lean/`, `next build` exports the site (copying that bundle into `out/_lean/`), and `node scripts/build-lean.mjs` swaps the React runtime in every exported page for the bundle. The bundle must exist before `next build`: Vercel's Next.js adapter records the files to deploy during `next build`, so a bundle created afterwards never reached production (the live site ran without JavaScript from November to December 2026). The HTML step refuses to run if the bundle did not come through `public/`. The HTML is exactly what Next.js rendered, so content cannot drift. Lighthouse mobile, home page: Performance 95 to 99 lean against 79 to 89 with the React runtime; desktop 100.
 
 Rule that keeps this working: interactive behaviour lives in plain TypeScript (`src/stage/`, `src/tools/`) bound to the markup, and is started from `scripts/static-entry.ts`. React client components are only thin wrappers that call the same functions, so `npm run dev` and `npm run build:next` behave the same.
 

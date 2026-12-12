@@ -12,5 +12,5 @@ export default defineConfig([
       "@next/next/no-html-link-for-pages": "off",
     },
   },
-  globalIgnores([".next/**", "out/**", "preview/**", "next-env.d.ts", "assets/**"]),
+  globalIgnores([".next/**", "out/**", "preview/**", "next-env.d.ts", "assets/**", "public/_lean/**", ".vercel/**"]),
 ]);

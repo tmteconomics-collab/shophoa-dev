@@ -8,3 +8,4 @@ docs/original-brief.md
 package-lock.json
 *.md
 character.config.json
+.vercel/
